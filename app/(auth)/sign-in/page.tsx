@@ -134,14 +134,13 @@ function SignInForm() {
 
 function Field({
   label,
-  ...props
+  onChange,
+  ...rest
 }: {
   label: string;
-  type: string;
   value: string;
   onChange: (v: string) => void;
-} & React.InputHTMLAttributes<HTMLInputElement>) {
-  const { onChange, ...rest } = props;
+} & Omit<React.InputHTMLAttributes<HTMLInputElement>, "onChange" | "value">) {
   return (
     <label className="flex flex-col gap-1.5">
       <span className="font-mono text-[10px] uppercase tracking-wider text-text-tertiary">
