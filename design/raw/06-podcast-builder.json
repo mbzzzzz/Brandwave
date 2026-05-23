@@ -1,0 +1,28 @@
+{
+  "id": 105,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"name\":\"projects/18245457433308458656/screens/87bd37f2e46449f394605dfc1f89d603\",\"title\":\"Podcast Builder\",\"screenshot\":{\"name\":\"projects/18245457433308458656/files/030ee61f98c04abeb0c6e2b00fcfa42e\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ADBb0uhWdVN001adS4PP9_U5eY0nqbwL6hV5v4OcDP8OB0PKJMrOzbnf3VuE5-IlkD2B81liWWs93DX3e-KAhpBIG3W70qWgqbxSgButfYL7piIjE3JTfm7bbeYCmWdDlMz1Wzf_8f9iVIUjf-piOYXgrcEevBW2hOYPhrqRNilZ3TZY0bWKgcxL83cDshxorHjuP1PCp-CmOu4F4mTE3Q2g1XtZjZ_jaB3VRnmp0KTZnkZscKAP7fy-pitBKJZH\"},\"htmlCode\":{\"name\":\"projects/18245457433308458656/files/cd0a1398d31844dea102a620f4827b84\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2Y2MTNkN2M2OTAxZjRiZmViNjM4NmVjZTcyODhkOGY5EgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"2560\",\"height\":\"2756\",\"deviceType\":\"DESKTOP\"}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "deviceType": "DESKTOP",
+      "height": "2756",
+      "htmlCode": {
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2Y2MTNkN2M2OTAxZjRiZmViNjM4NmVjZTcyODhkOGY5EgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086",
+        "mimeType": "text/html",
+        "name": "projects/18245457433308458656/files/cd0a1398d31844dea102a620f4827b84"
+      },
+      "name": "projects/18245457433308458656/screens/87bd37f2e46449f394605dfc1f89d603",
+      "screenshot": {
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhWdVN001adS4PP9_U5eY0nqbwL6hV5v4OcDP8OB0PKJMrOzbnf3VuE5-IlkD2B81liWWs93DX3e-KAhpBIG3W70qWgqbxSgButfYL7piIjE3JTfm7bbeYCmWdDlMz1Wzf_8f9iVIUjf-piOYXgrcEevBW2hOYPhrqRNilZ3TZY0bWKgcxL83cDshxorHjuP1PCp-CmOu4F4mTE3Q2g1XtZjZ_jaB3VRnmp0KTZnkZscKAP7fy-pitBKJZH",
+        "name": "projects/18245457433308458656/files/030ee61f98c04abeb0c6e2b00fcfa42e"
+      },
+      "title": "Podcast Builder",
+      "width": "2560"
+    }
+  }
+}

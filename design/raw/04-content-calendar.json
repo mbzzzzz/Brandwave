@@ -1,0 +1,28 @@
+{
+  "id": 103,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"name\":\"projects/18245457433308458656/screens/b30f8081b5514044a93dc34f75f1e3ad\",\"title\":\"Content Calendar\",\"screenshot\":{\"name\":\"projects/18245457433308458656/files/5ee44b3e694f41c09a7e52e14ff2c1e9\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ADBb0uiI_nuVKolp13W0QPi0NX-GdD_6BtiAkjpCbBqsBNcam8MkN3yjjHjSNWCZ8xnK4cL7W1ay_XW1cv44k59jBxtekqZyCG_dsPMZ2m-nS2b-PKpVSYEHwqqhIqA6O8OPDtmazVpqGRPnPRDBYrKoxGYrnbOdPbqy_7YmdBB404Pk2NoEjGwjH3O6mrxmXsOrFC-n3dbtTsR-IW52hRjd437kwO8kyCpeYhEW_1I1o4_K6hqJb_ishpM4TisW\"},\"htmlCode\":{\"name\":\"projects/18245457433308458656/files/87bfdb14fc8e492994fafc5d624249d9\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzgxNzhkZjMxNzkwZDQ4YjE4MzdkNGVjNGIwODJmMWE5EgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"2560\",\"height\":\"2048\",\"deviceType\":\"DESKTOP\"}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "deviceType": "DESKTOP",
+      "height": "2048",
+      "htmlCode": {
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzgxNzhkZjMxNzkwZDQ4YjE4MzdkNGVjNGIwODJmMWE5EgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086",
+        "mimeType": "text/html",
+        "name": "projects/18245457433308458656/files/87bfdb14fc8e492994fafc5d624249d9"
+      },
+      "name": "projects/18245457433308458656/screens/b30f8081b5514044a93dc34f75f1e3ad",
+      "screenshot": {
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiI_nuVKolp13W0QPi0NX-GdD_6BtiAkjpCbBqsBNcam8MkN3yjjHjSNWCZ8xnK4cL7W1ay_XW1cv44k59jBxtekqZyCG_dsPMZ2m-nS2b-PKpVSYEHwqqhIqA6O8OPDtmazVpqGRPnPRDBYrKoxGYrnbOdPbqy_7YmdBB404Pk2NoEjGwjH3O6mrxmXsOrFC-n3dbtTsR-IW52hRjd437kwO8kyCpeYhEW_1I1o4_K6hqJb_ishpM4TisW",
+        "name": "projects/18245457433308458656/files/5ee44b3e694f41c09a7e52e14ff2c1e9"
+      },
+      "title": "Content Calendar",
+      "width": "2560"
+    }
+  }
+}

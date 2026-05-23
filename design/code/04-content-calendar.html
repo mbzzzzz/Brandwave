@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brandwave - Calendar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "brand-tiktok": "#00F2EA",
+                        "secondary": "#4cd7f6",
+                        "text-secondary": "#94A3B8",
+                        "secondary-fixed": "#acedff",
+                        "on-secondary": "#003640",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "surface-dim": "#111317",
+                        "text-primary": "#FFFFFF",
+                        "outline": "#958ea0",
+                        "surface-card": "#15171C",
+                        "surface-tint": "#d0bcff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "primary-container": "#a078ff",
+                        "tertiary-container": "#ca801e",
+                        "surface-container-high": "#282a2d",
+                        "surface": "#111317",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#cbc3d7",
+                        "on-tertiary-container": "#3f2300",
+                        "border-subtle": "rgba(255, 255, 255, 0.06)",
+                        "on-error": "#690005",
+                        "primary": "#d0bcff",
+                        "on-secondary-container": "#00424e",
+                        "text-tertiary": "#64748B",
+                        "tertiary-fixed-dim": "#ffb869",
+                        "inverse-surface": "#e2e2e6",
+                        "on-surface": "#e2e2e6",
+                        "primary-fixed": "#e9ddff",
+                        "surface-container-highest": "#333538",
+                        "surface-container": "#1e2023",
+                        "on-tertiary-fixed": "#2c1700",
+                        "brand-linkedin": "#0077B5",
+                        "surface-bright": "#37393d",
+                        "inverse-on-surface": "#2f3034",
+                        "tertiary": "#ffb869",
+                        "on-background": "#e2e2e6",
+                        "on-primary-container": "#340080",
+                        "secondary-container": "#03b5d3",
+                        "surface-variant": "#333538",
+                        "on-primary": "#3c0091",
+                        "on-primary-fixed": "#23005c",
+                        "on-primary-fixed-variant": "#5516be",
+                        "brand-instagram": "#E1306C",
+                        "surface-container-lowest": "#0c0e11",
+                        "surface-container-low": "#1a1c1f",
+                        "tertiary-fixed": "#ffdcbb",
+                        "inverse-primary": "#6d3bd7",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#001f26",
+                        "background": "#111317",
+                        "on-tertiary-fixed-variant": "#673d00",
+                        "on-tertiary": "#482900",
+                        "outline-variant": "#494454"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "48px",
+                        "unit": "8px",
+                        "container-padding": "24px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["JetBrains Mono", "monospace"],
+                        "headline-lg": ["Geist", "sans-serif"],
+                        "headline-md": ["Geist", "sans-serif"],
+                        "display-lg": ["Geist", "sans-serif"],
+                        "headline-lg-mobile": ["Geist", "sans-serif"],
+                        "body-lg": ["Geist", "sans-serif"],
+                        "body-sm": ["Geist", "sans-serif"],
+                        "body-md": ["Geist", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0B0D10; /* Enforce global dark background */
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        /* Custom scrollbar for calendar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-text-primary antialiased h-screen flex overflow-hidden">
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col items-center py-6 gap-6 docked h-screen w-[72px] left-0 top-0 bg-surface dark:bg-surface border-r border-border-subtle shrink-0 z-40">
+<!-- Brand Logo -->
+<div class="mb-4">
+<img alt="Brandwave" class="w-10 h-10 rounded-md" src="data:image/png;base64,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"/>
+</div>
+<!-- Navigation Tabs -->
+<div class="flex flex-col gap-4 w-full px-2">
+<!-- Studio -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Studio">
+<span class="material-symbols-outlined text-[24px]">auto_awesome</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Studio</span>
+</a>
+<!-- Calendar (Active) -->
+<a class="flex flex-col items-center p-2 text-brand-tiktok bg-surface-container-high rounded-xl transition-all duration-200 ease-in-out group" href="#" title="Calendar">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-100">Calendar</span>
+</a>
+<!-- Library -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Library">
+<span class="material-symbols-outlined text-[24px]">folder_copy</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Library</span>
+</a>
+<!-- Brand Voice -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Brand Voice">
+<span class="material-symbols-outlined text-[24px]">record_voice_over</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Voice</span>
+</a>
+<!-- Podcasts -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Podcasts">
+<span class="material-symbols-outlined text-[24px]">mic</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Podcasts</span>
+</a>
+<!-- Connections -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Connections">
+<span class="material-symbols-outlined text-[24px]">link</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Connect</span>
+</a>
+<!-- Analytics -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Analytics">
+<span class="material-symbols-outlined text-[24px]">insights</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Stats</span>
+</a>
+</div>
+<div class="mt-auto flex flex-col gap-4 w-full px-2">
+<!-- Settings -->
+<a class="flex flex-col items-center p-2 text-text-secondary hover:text-text-primary hover:bg-surface-container transition-all duration-200 ease-in-out rounded-xl group" href="#" title="Settings">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="font-label-mono text-label-mono text-[10px] mt-1 opacity-0 group-hover:opacity-100 transition-opacity">Settings</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col min-w-0 overflow-hidden relative">
+<!-- TopNavBar (Desktop) -->
+<header class="hidden md:flex justify-between items-center h-16 px-6 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-border-subtle shrink-0 z-30">
+<div class="flex items-center gap-6">
+<h1 class="font-headline-md text-headline-md font-bold text-text-primary">Calendar</h1>
+<!-- Filters Cluster -->
+<div class="flex items-center gap-3 ml-4">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-border-subtle bg-surface-container-low hover:bg-surface-container transition-colors font-body-sm text-body-sm text-text-secondary">
+<span class="material-symbols-outlined text-[16px]">filter_list</span>
+                        All Platforms
+                        <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-full border border-border-subtle bg-surface-container-low hover:bg-surface-container transition-colors font-body-sm text-body-sm text-text-secondary">
+                        Status: All
+                        <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-4 border-r border-border-subtle pr-4">
+<a class="text-text-secondary pb-1 hover:text-text-primary transition-colors duration-200 font-label-mono text-label-mono" href="#">URL</a>
+<a class="text-text-secondary pb-1 hover:text-text-primary transition-colors duration-200 font-label-mono text-label-mono" href="#">Upload</a>
+<a class="text-text-secondary pb-1 hover:text-text-primary transition-colors duration-200 font-label-mono text-label-mono" href="#">Notion</a>
+</div>
+<button class="p-2 text-text-secondary hover:text-text-primary transition-colors rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-text-secondary hover:text-text-primary transition-colors rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="bg-gradient-to-r from-primary-container to-secondary-container text-white font-label-mono text-label-mono px-4 py-2 rounded-lg hover:opacity-90 transition-opacity ml-2">
+                    Generate all
+                </button>
+</div>
+</header>
+<!-- Mobile Header (Visible only on md:hidden) -->
+<header class="md:hidden flex justify-between items-center h-16 px-4 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-border-subtle shrink-0 z-30">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-text-primary">Calendar</h1>
+<button class="p-2 text-text-secondary">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</header>
+<!-- Calendar Canvas -->
+<main class="flex-1 overflow-auto p-4 md:p-6 pb-24 md:pb-6 relative z-10">
+<!-- Month Header -->
+<div class="flex justify-between items-center mb-6">
+<div class="flex items-center gap-4">
+<h2 class="font-headline-md text-headline-md font-semibold text-text-primary">October 2023</h2>
+<div class="flex items-center gap-1">
+<button class="p-1 text-text-secondary hover:text-text-primary rounded hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-1 text-text-secondary hover:text-text-primary rounded hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<button class="font-label-mono text-label-mono text-text-secondary px-3 py-1.5 border border-border-subtle rounded-md hover:bg-surface-container transition-colors">
+                    Today
+                </button>
+</div>
+<!-- Calendar Grid -->
+<div class="grid grid-cols-7 gap-px bg-border-subtle rounded-xl overflow-hidden border border-border-subtle h-[800px]">
+<!-- Days of week -->
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Sun</span></div>
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Mon</span></div>
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Tue</span></div>
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Wed</span></div>
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Thu</span></div>
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Fri</span></div>
+<div class="bg-surface-card p-3 text-center border-b border-border-subtle"><span class="font-label-mono text-label-mono text-text-secondary uppercase">Sat</span></div>
+<!-- Row 1 -->
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">24</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">25</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">26</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">27</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">28</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">29</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">30</span></div>
+<!-- Row 2 -->
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">1</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">2</span>
+<!-- LinkedIn Card -->
+<div class="mt-2 bg-surface-container rounded-md border-l-2 border-brand-linkedin p-2 cursor-grab active:cursor-grabbing hover:border-brand-linkedin/50 transition-all group/card">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-brand-linkedin"></span>
+<span class="font-label-mono text-[10px] text-text-secondary leading-none">10:00 AM</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-text-tertiary opacity-0 group-hover/card:opacity-100 transition-opacity cursor-grab">drag_indicator</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-primary line-clamp-2 leading-tight">Q3 Launch Announcement strategy...</p>
+<div class="mt-2 inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-high border border-border-subtle">
+<span class="font-label-mono text-[9px] text-text-secondary uppercase">Scheduled</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">3</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">4</span>
+<!-- X Card -->
+<div class="mt-2 bg-surface-container rounded-md border-l-2 border-[#E7E9EA] p-2 cursor-grab active:cursor-grabbing hover:border-[#E7E9EA]/50 transition-all group/card">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#E7E9EA]"></span>
+<span class="font-label-mono text-[10px] text-text-secondary leading-none">1:30 PM</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-text-tertiary opacity-0 group-hover/card:opacity-100 transition-opacity cursor-grab">drag_indicator</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-primary line-clamp-2 leading-tight">Feature teardown thread: new AI models</p>
+<div class="mt-2 inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-high border border-border-subtle">
+<span class="font-label-mono text-[9px] text-text-secondary uppercase">Draft</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">5</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative ring-1 ring-inset ring-brand-tiktok bg-surface-container-lowest">
+<span class="font-body-sm text-body-sm text-brand-tiktok font-medium">6</span>
+<!-- Today indicator -->
+<div class="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-brand-tiktok"></div>
+<!-- Instagram Card -->
+<div class="mt-2 bg-surface-container rounded-md border-l-2 border-brand-instagram p-2 cursor-grab active:cursor-grabbing hover:border-brand-instagram/50 transition-all group/card">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-brand-instagram"></span>
+<span class="font-label-mono text-[10px] text-text-secondary leading-none">4:00 PM</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-text-tertiary opacity-0 group-hover/card:opacity-100 transition-opacity cursor-grab">drag_indicator</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-primary line-clamp-2 leading-tight">Behind the scenes: Studio setup tour</p>
+<div class="mt-2 inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-high border border-border-subtle">
+<span class="font-label-mono text-[9px] text-brand-tiktok uppercase">Ready</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">7</span>
+</div>
+<!-- Row 3 -->
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">8</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">9</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">10</span>
+<!-- TikTok Card -->
+<div class="mt-2 bg-surface-container rounded-md border-l-2 border-brand-tiktok p-2 cursor-grab active:cursor-grabbing hover:border-brand-tiktok/50 transition-all group/card">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-brand-tiktok"></span>
+<span class="font-label-mono text-[10px] text-text-secondary leading-none">6:00 PM</span>
+</div>
+<span class="material-symbols-outlined text-[14px] text-text-tertiary opacity-0 group-hover/card:opacity-100 transition-opacity cursor-grab">drag_indicator</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-primary line-clamp-2 leading-tight">Trending audio sync with new UI reveal</p>
+<div class="mt-2 inline-flex items-center px-1.5 py-0.5 rounded-sm bg-surface-container-high border border-border-subtle">
+<span class="font-label-mono text-[9px] text-text-secondary uppercase">Published</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">11</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">12</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">13</span>
+</div>
+<div class="bg-surface-card p-2 min-h-[120px] group transition-colors hover:bg-surface-container-low relative">
+<span class="font-body-sm text-body-sm text-text-primary font-medium">14</span>
+</div>
+<!-- Fill remaining rows lightly to show structure -->
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">15</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">16</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">17</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">18</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">19</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">20</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">21</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">22</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">23</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">24</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">25</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">26</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">27</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">28</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">29</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">30</span></div>
+<div class="bg-surface-card p-2 min-h-[120px]"><span class="font-body-sm text-body-sm text-text-primary font-medium">31</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">1</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">2</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">3</span></div>
+<div class="bg-surface-card p-2 min-h-[120px] opacity-50"><span class="font-body-sm text-body-sm text-text-secondary">4</span></div>
+</div>
+</main>
+</div>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-4 bg-surface-card/80 dark:bg-surface-card/80 backdrop-blur-xl rounded-full px-6 py-3 border border-border-subtle shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center text-text-primary px-4 py-2 hover:scale-105 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+<span class="font-label-mono text-[10px] mt-1">Voice match</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-4 py-2 hover:scale-105 active:scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">auto_fix_high</span>
+<span class="font-label-mono text-[10px] mt-1">Generate all</span>
+</a>
+</nav>
+</body></html>

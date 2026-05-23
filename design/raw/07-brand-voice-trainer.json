@@ -1,0 +1,28 @@
+{
+  "id": 106,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"name\":\"projects/18245457433308458656/screens/4c8fb3a103d949698da6eaedab59a90c\",\"title\":\"Brand Voice Trainer\",\"screenshot\":{\"name\":\"projects/18245457433308458656/files/ee37ba4b7dd14384996a0fe461a619b5\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ADBb0uhl4nSXOFXJ8E5XyXpzj0Ce5fc9FDGUZMtYZlUjq1J-agM0ik31f8_2DegU_45MfGisNJ7bjwFfWFZcMyc7X8EXnhF_cCCgz8zz3v5F-36MqjYXaRleGMKggaY0q08c5h9dAjHPcfcu-ifOf4NIih2OtpSc_HjnJcCujbwZ7ItmOANdyx5AGwC-Ki2rNyTvpfee2BzK3n-fNyO9ZsVs4pVZNhdUfa5I8PB__6h1IX1u3tnV1XaaGTwkRgBo\"},\"htmlCode\":{\"name\":\"projects/18245457433308458656/files/8e1a5cc486384a60945e97b0ce4c3eaf\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2ExODQ3OTg0MDA4ODQxY2FhMDkwMzhkNWIwZTI2ZmUzEgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"2560\",\"height\":\"2048\",\"deviceType\":\"DESKTOP\"}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "deviceType": "DESKTOP",
+      "height": "2048",
+      "htmlCode": {
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2ExODQ3OTg0MDA4ODQxY2FhMDkwMzhkNWIwZTI2ZmUzEgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086",
+        "mimeType": "text/html",
+        "name": "projects/18245457433308458656/files/8e1a5cc486384a60945e97b0ce4c3eaf"
+      },
+      "name": "projects/18245457433308458656/screens/4c8fb3a103d949698da6eaedab59a90c",
+      "screenshot": {
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhl4nSXOFXJ8E5XyXpzj0Ce5fc9FDGUZMtYZlUjq1J-agM0ik31f8_2DegU_45MfGisNJ7bjwFfWFZcMyc7X8EXnhF_cCCgz8zz3v5F-36MqjYXaRleGMKggaY0q08c5h9dAjHPcfcu-ifOf4NIih2OtpSc_HjnJcCujbwZ7ItmOANdyx5AGwC-Ki2rNyTvpfee2BzK3n-fNyO9ZsVs4pVZNhdUfa5I8PB__6h1IX1u3tnV1XaaGTwkRgBo",
+        "name": "projects/18245457433308458656/files/ee37ba4b7dd14384996a0fe461a619b5"
+      },
+      "title": "Brand Voice Trainer",
+      "width": "2560"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": 104,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"name\":\"projects/18245457433308458656/screens/d4787ab54632436bbb5c5f166a320aac\",\"title\":\"Platform Connections\",\"screenshot\":{\"name\":\"projects/18245457433308458656/files/b88b85cbfac540f792b9da41d1385e12\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ADBb0uivC8LzRm06tS7cl-DyBTqhTQ1vkHetpRP-1UQ3CJ7T1ejVUP77ighOeDMVIDy4OluHT4VMHnKT4gRtufBQzNb24Y-L1A49CEWW-SUVg93DIH2fzeumAru2FhOYcXvScb-o83fqW7761ruyIEGB5UjZudFnneqnOAYrmL1nWB5UQGYClZo3dSwABW9f4s3EUfH52SHp9mraXWL9hdwRKYs-N_vUz4LNO0qBfCp0vNYO3sntKVhmY6qstPM\"},\"htmlCode\":{\"name\":\"projects/18245457433308458656/files/72f478be89fd4fc3a2d75d7e92b8839a\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2JjMWEyMzA0MDZiZjRhODhiOGRkOTVlZjQzZDcyMjRiEgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"2560\",\"height\":\"2532\",\"deviceType\":\"DESKTOP\"}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "deviceType": "DESKTOP",
+      "height": "2532",
+      "htmlCode": {
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2JjMWEyMzA0MDZiZjRhODhiOGRkOTVlZjQzZDcyMjRiEgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086",
+        "mimeType": "text/html",
+        "name": "projects/18245457433308458656/files/72f478be89fd4fc3a2d75d7e92b8839a"
+      },
+      "name": "projects/18245457433308458656/screens/d4787ab54632436bbb5c5f166a320aac",
+      "screenshot": {
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uivC8LzRm06tS7cl-DyBTqhTQ1vkHetpRP-1UQ3CJ7T1ejVUP77ighOeDMVIDy4OluHT4VMHnKT4gRtufBQzNb24Y-L1A49CEWW-SUVg93DIH2fzeumAru2FhOYcXvScb-o83fqW7761ruyIEGB5UjZudFnneqnOAYrmL1nWB5UQGYClZo3dSwABW9f4s3EUfH52SHp9mraXWL9hdwRKYs-N_vUz4LNO0qBfCp0vNYO3sntKVhmY6qstPM",
+        "name": "projects/18245457433308458656/files/b88b85cbfac540f792b9da41d1385e12"
+      },
+      "title": "Platform Connections",
+      "width": "2560"
+    }
+  }
+}

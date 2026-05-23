@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brandwave - Brand Voice Trainer Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "brand-tiktok": "#00F2EA",
+                        "secondary": "#4cd7f6",
+                        "text-secondary": "#94A3B8",
+                        "secondary-fixed": "#acedff",
+                        "on-secondary": "#003640",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "surface-dim": "#111317",
+                        "text-primary": "#FFFFFF",
+                        "outline": "#958ea0",
+                        "surface-card": "#15171C",
+                        "surface-tint": "#d0bcff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "primary-container": "#a078ff",
+                        "tertiary-container": "#ca801e",
+                        "surface-container-high": "#282a2d",
+                        "surface": "#111317",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#cbc3d7",
+                        "on-tertiary-container": "#3f2300",
+                        "border-subtle": "rgba(255, 255, 255, 0.06)",
+                        "on-error": "#690005",
+                        "primary": "#d0bcff",
+                        "on-secondary-container": "#00424e",
+                        "text-tertiary": "#64748B",
+                        "tertiary-fixed-dim": "#ffb869",
+                        "inverse-surface": "#e2e2e6",
+                        "on-surface": "#e2e2e6",
+                        "primary-fixed": "#e9ddff",
+                        "surface-container-highest": "#333538",
+                        "surface-container": "#1e2023",
+                        "on-tertiary-fixed": "#2c1700",
+                        "brand-linkedin": "#0077B5",
+                        "surface-bright": "#37393d",
+                        "inverse-on-surface": "#2f3034",
+                        "tertiary": "#ffb869",
+                        "on-background": "#e2e2e6",
+                        "on-primary-container": "#340080",
+                        "secondary-container": "#03b5d3",
+                        "surface-variant": "#333538",
+                        "on-primary": "#3c0091",
+                        "on-primary-fixed": "#23005c",
+                        "on-primary-fixed-variant": "#5516be",
+                        "brand-instagram": "#E1306C",
+                        "surface-container-lowest": "#0c0e11",
+                        "surface-container-low": "#1a1c1f",
+                        "tertiary-fixed": "#ffdcbb",
+                        "inverse-primary": "#6d3bd7",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#001f26",
+                        "background": "#111317",
+                        "on-tertiary-fixed-variant": "#673d00",
+                        "on-tertiary": "#482900",
+                        "outline-variant": "#494454"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "48px",
+                        "unit": "8px",
+                        "container-padding": "24px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["JetBrains Mono"],
+                        "headline-lg": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-lg": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "body-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .shimmer-bg {
+            background: linear-gradient(90deg, rgba(139, 92, 246, 0.5) 0%, rgba(6, 182, 212, 0.5) 50%, rgba(139, 92, 246, 0.5) 100%);
+            background-size: 200% auto;
+            animation: shimmer 2s linear infinite;
+        }
+        @keyframes shimmer {
+            to {
+                background-position: 200% center;
+            }
+        }
+        .glow-border {
+            box-shadow: 0 0 10px rgba(6, 182, 212, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-text-primary min-h-screen flex flex-col font-body-md antialiased selection:bg-brand-tiktok selection:text-background">
+<!-- Top App Bar (Simplified for Onboarding - Suppressed Navigation Shell) -->
+<header class="flex justify-between items-center h-16 px-6 border-b border-border-subtle bg-surface/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<img alt="Brandwave Logo" class="w-8 h-8 rounded-lg object-cover" src="data:image/png;base64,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"/>
+<span class="font-headline-md text-headline-md font-bold text-text-primary hidden sm:block">Brandwave</span>
+</div>
+<div>
+<button class="font-label-mono text-label-mono text-text-secondary hover:text-text-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">help</span> Help
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center p-6 sm:p-12 md:p-section-gap max-w-[1440px] mx-auto w-full">
+<!-- Header Section -->
+<div class="w-full max-w-5xl mb-12 text-center md:text-left">
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-headline-lg-mobile mb-4">Teaching Brandwave your voice.</h1>
+<p class="font-body-lg text-body-lg text-text-secondary max-w-2xl">
+                We'll analyze your existing content to build a precise, AI-driven model of your brand's unique tone, style, and structure.
+            </p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left Column: Input Area -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- URL Input Card -->
+<div class="bg-surface-card rounded-xl border border-border-subtle p-container-padding transition-all duration-300 hover:border-outline-variant group">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-brand-tiktok">link</span>
+<h2 class="font-headline-md text-body-lg font-semibold">Connect URLs</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary mb-4">
+                        Paste links to your best blog posts, landing pages, or newsletters.
+                    </p>
+<div class="relative">
+<input class="w-full bg-background border border-border-subtle rounded-lg px-4 py-3 font-body-md text-text-primary focus:outline-none focus:border-brand-tiktok focus:ring-1 focus:ring-brand-tiktok transition-all glow-border placeholder-text-tertiary" placeholder="https://yourwebsite.com/best-post" type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 bg-surface-container-high text-text-primary font-label-mono text-label-mono px-3 py-1.5 rounded-md hover:bg-surface-bright transition-colors">
+                            Add
+                        </button>
+</div>
+<!-- Added Links Pills -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 bg-surface-container border border-border-subtle rounded-full px-3 py-1 font-label-mono text-label-mono text-text-secondary">
+                            brandwave.ai/about
+                            <button class="hover:text-error transition-colors"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+</div>
+</div>
+<!-- Upload Area Card -->
+<div class="bg-surface-card rounded-xl border border-border-subtle p-container-padding transition-all duration-300 hover:border-outline-variant relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent pointer-events-none"></div>
+<div class="flex items-center gap-3 mb-4 relative z-10">
+<span class="material-symbols-outlined text-primary">upload_file</span>
+<h2 class="font-headline-md text-body-lg font-semibold">Upload Documents</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary mb-6 relative z-10">
+                        Drag and drop PDFs, Word docs, or text files containing your brand guidelines or social copy.
+                    </p>
+<div class="border-2 border-dashed border-border-subtle rounded-lg p-8 flex flex-col items-center justify-center text-center hover:border-primary/50 transition-colors cursor-pointer bg-background/50 relative z-10 group">
+<span class="material-symbols-outlined text-4xl text-text-tertiary mb-3 group-hover:text-primary transition-colors">cloud_upload</span>
+<p class="font-body-md text-body-md text-text-primary mb-1">Click to upload or drag and drop</p>
+<p class="font-label-mono text-label-mono text-text-tertiary">TXT, PDF, DOCX (Max 10MB)</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Analysis Result -->
+<div class="lg:col-span-5 bg-surface-card rounded-xl border border-border-subtle p-container-padding h-full flex flex-col">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-tertiary-fixed-dim animate-pulse">model_training</span>
+<h2 class="font-headline-md text-body-lg font-semibold">Analysis Engine</h2>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary mb-6 border-b border-border-subtle pb-4">
+                    What we've learned so far...
+                </p>
+<!-- Insights List -->
+<div class="flex-grow flex flex-col gap-4">
+<!-- Insight 1 -->
+<div class="flex items-start gap-3 bg-surface-container-low rounded-lg p-4 border border-border-subtle">
+<div class="bg-primary-container/20 p-1.5 rounded-md mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-primary">person</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-text-primary">You write in first-person plural.</p>
+<p class="font-label-mono text-[10px] text-text-tertiary mt-1 uppercase tracking-wider">Perspective</p>
+</div>
+</div>
+<!-- Insight 2 -->
+<div class="flex items-start gap-3 bg-surface-container-low rounded-lg p-4 border border-border-subtle">
+<div class="bg-secondary-container/20 p-1.5 rounded-md mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-brand-tiktok">balance</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-text-primary">You avoid superlatives.</p>
+<p class="font-label-mono text-[10px] text-text-tertiary mt-1 uppercase tracking-wider">Tone</p>
+</div>
+</div>
+<!-- Insight 3 -->
+<div class="flex items-start gap-3 bg-surface-container-low rounded-lg p-4 border border-border-subtle">
+<div class="bg-tertiary-container/20 p-1.5 rounded-md mt-0.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">short_text</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-text-primary">Your average sentence is 14 words.</p>
+<p class="font-label-mono text-[10px] text-text-tertiary mt-1 uppercase tracking-wider">Structure</p>
+</div>
+</div>
+</div>
+<!-- Active Processing Indicator -->
+<div class="mt-8 pt-6 border-t border-border-subtle flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-brand-tiktok animate-ping"></div>
+<span class="font-label-mono text-label-mono text-text-secondary">Analyzing input...</span>
+</div>
+<span class="font-label-mono text-label-mono text-primary">35% Match Confidence</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Progress & Action Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-card/90 backdrop-blur-xl border-t border-border-subtle z-50">
+<!-- Progress Bar Line -->
+<div class="h-1 w-full bg-surface-container">
+<div class="h-full shimmer-bg w-[35%] rounded-r-full"></div>
+</div>
+<div class="max-w-[1440px] mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-label-mono text-label-mono text-text-secondary mb-1">Step 2 of 4</span>
+<span class="font-body-sm text-body-sm text-text-primary font-medium">Voice Extraction</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2 rounded-lg font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-container transition-colors">
+                    Skip for now
+                </button>
+<button class="px-6 py-2 rounded-lg font-body-sm text-body-sm font-semibold bg-gradient-to-r from-primary to-brand-tiktok text-surface-container-lowest hover:opacity-90 transition-opacity flex items-center gap-2 shadow-[0_0_15px_rgba(0,242,234,0.3)]">
+                    Continue to Fine-Tuning <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

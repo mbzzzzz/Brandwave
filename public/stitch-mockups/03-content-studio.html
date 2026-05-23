@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brandwave - Content Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #282a2d;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #333538;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "brand-tiktok": "#00F2EA",
+                        "secondary": "#4cd7f6",
+                        "text-secondary": "#94A3B8",
+                        "secondary-fixed": "#acedff",
+                        "on-secondary": "#003640",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "surface-dim": "#111317",
+                        "text-primary": "#FFFFFF",
+                        "outline": "#958ea0",
+                        "surface-card": "#15171C",
+                        "surface-tint": "#d0bcff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "primary-container": "#a078ff",
+                        "tertiary-container": "#ca801e",
+                        "surface-container-high": "#282a2d",
+                        "surface": "#111317",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#cbc3d7",
+                        "on-tertiary-container": "#3f2300",
+                        "border-subtle": "rgba(255, 255, 255, 0.06)",
+                        "on-error": "#690005",
+                        "primary": "#d0bcff",
+                        "on-secondary-container": "#00424e",
+                        "text-tertiary": "#64748B",
+                        "tertiary-fixed-dim": "#ffb869",
+                        "inverse-surface": "#e2e2e6",
+                        "on-surface": "#e2e2e6",
+                        "primary-fixed": "#e9ddff",
+                        "surface-container-highest": "#333538",
+                        "surface-container": "#1e2023",
+                        "on-tertiary-fixed": "#2c1700",
+                        "brand-linkedin": "#0077B5",
+                        "surface-bright": "#37393d",
+                        "inverse-on-surface": "#2f3034",
+                        "tertiary": "#ffb869",
+                        "on-background": "#e2e2e6",
+                        "on-primary-container": "#340080",
+                        "secondary-container": "#03b5d3",
+                        "surface-variant": "#333538",
+                        "on-primary": "#3c0091",
+                        "on-primary-fixed": "#23005c",
+                        "on-primary-fixed-variant": "#5516be",
+                        "brand-instagram": "#E1306C",
+                        "surface-container-lowest": "#0c0e11",
+                        "surface-container-low": "#1a1c1f",
+                        "tertiary-fixed": "#ffdcbb",
+                        "inverse-primary": "#6d3bd7",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#001f26",
+                        "background": "#111317",
+                        "on-tertiary-fixed-variant": "#673d00",
+                        "on-tertiary": "#482900",
+                        "outline-variant": "#494454"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "48px",
+                        "unit": "8px",
+                        "container-padding": "24px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["JetBrains Mono"],
+                        "headline-lg": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-lg": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "body-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-text-primary font-body-md overflow-hidden selection:bg-brand-tiktok selection:text-background h-screen flex">
+<!-- JSON Component: SideNavBar -->
+<nav class="docked h-screen w-[72px] left-0 top-0 bg-surface dark:bg-surface flex flex-col items-center py-6 gap-6 z-40 relative flex-shrink-0">
+<!-- Logo -->
+<div class="mb-4">
+<img alt="Brandwave" class="w-10 h-10 rounded-md" src="data:image/png;base64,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"/>
+</div>
+<ul class="flex flex-col gap-2 w-full px-2">
+<!-- Studio (Active) -->
+<li class="group">
+<a aria-label="Studio" class="flex flex-col items-center justify-center p-2 text-brand-tiktok bg-surface-container-high rounded-xl transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</a>
+</li>
+<!-- Calendar -->
+<li class="group">
+<a aria-label="Calendar" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+</a>
+</li>
+<!-- Library -->
+<li class="group">
+<a aria-label="Library" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">folder_copy</span>
+</a>
+</li>
+<!-- Brand Voice -->
+<li class="group">
+<a aria-label="Brand Voice" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">record_voice_over</span>
+</a>
+</li>
+<!-- Podcasts -->
+<li class="group">
+<a aria-label="Podcasts" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">mic</span>
+</a>
+</li>
+<!-- Connections -->
+<li class="group">
+<a aria-label="Connections" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+</li>
+<!-- Analytics -->
+<li class="group">
+<a aria-label="Analytics" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">insights</span>
+</a>
+</li>
+<!-- Settings -->
+<li class="group mt-auto pt-4 border-t border-border-subtle">
+<a aria-label="Settings" class="flex flex-col items-center justify-center p-2 text-text-secondary transition-all duration-200 ease-in-out hover:text-text-primary hover:bg-surface-container rounded-xl" href="#">
+<span class="material-symbols-outlined">settings</span>
+</a>
+</li>
+</ul>
+<div class="mt-auto">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center border border-border-subtle overflow-hidden">
+<img alt="Workspace Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFShhYP0VOadNjA0xNGuDTjxDjU1OlB3nLvBBf4-8U0fUud9X48RtlnyuYp4jF4iH5zJTLNcoi7Ab3vJOumTknoVbZWYhA-LyeeiOPC4CxwiRfFse6qEIdTyl2l8-r40aqtqKfwJqXAKN-fhzCEAG5YpDlT8y7Gp9dgdlOKjnWNSX6P4KmFvJMN-C3FCJmxkvZ6dwXtykk6Bu5Htb0B8RkwLKswN9o20ftu5KHvqap0_ChH8llFN0X0Q363m_Iu70fCs3ff1zvSzHN"/>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col min-w-0 bg-background relative z-10 overflow-hidden">
+<!-- JSON Component: TopNavBar -->
+<header class="flex justify-between items-center h-16 px-6 bg-surface/80 dark:bg-surface/80 backdrop-blur-md z-30 flex-shrink-0">
+<div class="flex items-center gap-6">
+<!-- Brand Logo / Title -->
+<h1 class="font-headline-md text-headline-md font-bold text-text-primary">Brandwave</h1>
+<!-- Navigation Links -->
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-brand-tiktok border-b-2 border-brand-tiktok pb-1 font-label-mono text-label-mono transition-colors duration-200 hover:text-text-primary" href="#">URL</a>
+<a class="text-text-secondary pb-1 font-label-mono text-label-mono transition-colors duration-200 hover:text-text-primary" href="#">Upload</a>
+<a class="text-text-secondary pb-1 font-label-mono text-label-mono transition-colors duration-200 hover:text-text-primary" href="#">Notion</a>
+</nav>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center justify-center w-10 h-10 rounded-full text-text-secondary hover:text-text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="hidden md:flex items-center justify-center w-10 h-10 rounded-full text-text-secondary hover:text-text-primary hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="bg-gradient-to-r from-primary to-brand-tiktok text-surface-card font-label-mono text-label-mono px-4 py-2 rounded-lg font-bold hover:opacity-90 transition-opacity">
+                    Generate all
+                </button>
+</div>
+</header>
+<!-- Workspace (Center + Right Columns) -->
+<main class="flex-1 flex overflow-hidden">
+<!-- Center Column: Workspace -->
+<div class="flex-1 flex flex-col overflow-y-auto min-w-0 p-container-padding gap-container-padding pb-32">
+<!-- Top Source Panel -->
+<section class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent pointer-events-none"></div>
+<div class="flex items-center gap-2 text-text-secondary font-label-mono text-label-mono relative z-10">
+<span class="material-symbols-outlined text-base">link</span>
+<input class="bg-transparent border-none outline-none flex-1 text-text-primary focus:ring-0 p-0" readonly="" type="text" value="https://blog.northwind.co/saas-onboarding-tips"/>
+</div>
+<div class="flex items-start gap-4 p-4 bg-surface rounded-lg border border-border-subtle relative z-10">
+<div class="w-20 h-20 rounded bg-surface-container-high flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img alt="Preview" class="w-full h-full object-cover opacity-80" data-alt="A high-contrast abstract digital artwork representing speed and efficiency in software development. The composition features sharp, dynamic geometric streaks of neon cyan and vibrant violet cutting across a deep, minimalist dark-mode background. The lighting is focused and technical, suggesting high performance and rapid acceleration. The overall mood is sleek, modern, and highly professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw33PhIUwtSpLdpQGzbin8FLqdcoWmsFbPCIirxoiFQWssaVRLETZq5W8lG51kXxvDvB_3cQ12Oel2DomMin1N6D7eNLCtqqiAkoa73Th4Qnbr1yV1Qi9BHpDlul-8CaVXnwBJU2FtLLXD9JEwVfHQc6_cfL903gDZIfr1v1II0zpcm3if56n0u_UzIeCa8yTZlt31sh9i50Dq-q2670M10avgocke8aOPvrNbqyF3YuQWZ-nDesxnkeJYPPwACNVff-Wi6uhcJahA"/>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-text-primary">5 ways we cut SaaS onboarding from 14 days to 2</h2>
+<p class="font-body-sm text-body-sm text-text-secondary line-clamp-2">A deep dive into the UX patterns and technical choices that allowed us to streamline our customer journey and significantly improve activation rates.</p>
+</div>
+</div>
+</section>
+<!-- Generated Outputs Grid -->
+<section class="grid grid-cols-1 xl:grid-cols-2 gap-container-padding">
+<!-- Card 1: LinkedIn -->
+<article class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 hover:border-outline-variant transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-brand-linkedin">work</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">LinkedIn Post</span>
+</div>
+<span class="bg-surface-container px-2 py-1 rounded font-label-mono text-label-mono text-text-tertiary flex items-center gap-1 border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                                Claude Sonnet 4.6
+                            </span>
+</div>
+<p class="font-body-md text-body-md text-text-primary flex-1">
+                            Excited to share how we transformed our onboarding flow. By rethinking the core user journey, we managed to cut our setup time from 14 days down to just 2. Here are the 5 key UX changes that made it happen... 🚀 #SaaS #ProductDesign #Growth
+                        </p>
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+</div>
+</article>
+<!-- Card 2: Instagram Carousel -->
+<article class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 hover:border-outline-variant transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-brand-instagram">photo_camera</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">Instagram Carousel</span>
+</div>
+<span class="bg-surface-container px-2 py-1 rounded font-label-mono text-label-mono text-text-tertiary flex items-center gap-1 border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-brand-tiktok inline-block"></span>
+                                Imagen 4
+                            </span>
+</div>
+<div class="flex-1 grid grid-cols-3 gap-2">
+<div class="bg-surface rounded-lg aspect-square border border-border-subtle overflow-hidden relative">
+<img alt="Slide 1" class="w-full h-full object-cover" data-alt="A minimalist, high-end presentation slide design in dark mode. The slide features large, bold white typography stating '14 Days to 2'. The background is a sleek charcoal grey with subtle, glassmorphic UI elements and a soft violet gradient glow emanating from the bottom left corner. The aesthetic is clean, technical, and perfectly suited for a premium tech brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFD-pY6MTBuCg02R8wa1BMuPFjOXyQfMHecHWRjqLEiGCeONdOAoJ5qnL9uoODcbm79SK2ReTNDAf5z5EKAwCVsWmQuoNO6_UZDH4Ac5i1JcSAkUB9k8PHeEd5800YjpymYtdl96Gi7RrbDpSlefv4o3LnM1izkVj_fMi6gc4ypgB7BO7OBmBo8KG22kT4MaOmEyeu3eA7injr-qAJ17Ixyenetjhyne3XVJlrKc5338q4gXTr1JbK80pGAC_lCxXiQtlCQrhybpLU"/>
+</div>
+<div class="bg-surface rounded-lg aspect-square border border-border-subtle overflow-hidden relative">
+<img alt="Slide 2" class="w-full h-full object-cover" data-alt="A futuristic, abstract diagram illustrating a streamlined workflow. The diagram uses thin, precise glowing cyan lines connecting modular nodes against a deep black background. The visual style is highly technical and modern, resembling an elegant architectural blueprint combined with a high-tech UI dashboard. The lighting is sharp and deliberate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMALce7L-AHzw_zYNaHsMPN-ig94MoiMMToLbutnjBpE4qcRCTw-5Io_6568wmwiodB11Hg0sZi42KN3cwdP0yyWjft0G7FF1_IRgfsea-ec4CS3GdURM6NbqoOfLyXk8AFKWr2dDwajcY9lb4pEbdVtNglCzBu5WedfLGsgxnEcJ4ep21URRTKUuAn6lX0yOm5twaLz-QcyDgdcvyH9R4ygXmaueNZ4TVbxgh5E2tLxRRZFzDx3IkYaWAgH8-IrgMJoak-CSj6a-c"/>
+</div>
+<div class="bg-surface rounded-lg aspect-square border border-border-subtle overflow-hidden relative">
+<img alt="Slide 3" class="w-full h-full object-cover" data-alt="A sleek, close-up rendering of a modern mobile interface floating in a dark, minimalist space. The screen displays a simple 'Setup Complete' checkmark in vibrant neon cyan. The device itself is rendered with smooth, glass-like materials and subtle purple edge lighting. The composition conveys efficiency, speed, and premium digital design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfFP6Tn2KhmDK78uUpnm7X803sx25aAjEuXSIWvfHJa83yjaE4SPH_GzStg47RqiBdNCmZyo6CpKh81SS4AUYhIsWAfrsAfWq6XPXlrKg6ocntgBIbRjN9K7DXArQ_TYy-XDe0MdqSjU4VQjhs-xjR0mW3d6XkAkHRWFYAYGqDC3r3ISqWB1dQeYSbX8cA9HHTbAD2n1O56RehtmXCPEyDuMjeQgW9cr2uwIcWKeb1hrvpDd46u2mzr0fVqBsA7Mc1NE0uDmS4h6z9"/>
+</div>
+</div>
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity mt-2">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">download</span>
+</button>
+</div>
+</article>
+<!-- Card 3: X Thread -->
+<article class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 hover:border-outline-variant transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-primary">chat</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">X Thread</span>
+</div>
+<span class="bg-surface-container px-2 py-1 rounded font-label-mono text-label-mono text-text-tertiary flex items-center gap-1 border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                                Claude Sonnet 4.6
+                            </span>
+</div>
+<div class="flex flex-col gap-3 flex-1 relative pl-4 border-l-2 border-surface-container">
+<p class="font-body-sm text-body-sm text-text-primary relative">
+<span class="absolute -left-[23px] top-1 w-3 h-3 rounded-full bg-surface-card border-2 border-text-secondary"></span>
+                                1/5 Scaling onboarding shouldn't be a bottleneck. But for many SaaS teams, it is. We spent 3 months rebuilding ours from the ground up. Here’s what we learned... 👇
+                            </p>
+<p class="font-body-sm text-body-sm text-text-secondary relative line-clamp-2">
+<span class="absolute -left-[23px] top-1 w-3 h-3 rounded-full bg-surface-card border-2 border-surface-container"></span>
+                                2/5 The biggest mistake? Asking for everything upfront. We delayed non-essential setup steps until day 3. The result? Completion rates jumped by 40%.
+                            </p>
+</div>
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+</button>
+</div>
+</article>
+<!-- Card 4: TikTok Script -->
+<article class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 hover:border-outline-variant transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-primary">play_circle</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">TikTok Script</span>
+</div>
+<span class="bg-surface-container px-2 py-1 rounded font-label-mono text-label-mono text-text-tertiary flex items-center gap-1 border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-tertiary inline-block"></span>
+                                Veo 3
+                            </span>
+</div>
+<div class="flex-1 bg-surface rounded-lg p-4 border border-border-subtle font-body-sm text-body-sm text-text-primary font-mono whitespace-pre-wrap">
+[HOOK: Quick zoom on screen showing '14 Days']
+"The secret to 2-day onboarding? It's not what you think."
+
+[CUT: Fast paced B-roll of coding/dashboard]
+"We used to force users through a 14-day setup maze. Activation was terrible."
+
+[TEXT ON SCREEN: Delay The Ask]
+"So we tried one simple UX trick: Delaying the ask..."
+                        </div>
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity mt-2">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">edit</span>
+</button>
+</div>
+</article>
+<!-- Card 5: Meta Ad -->
+<article class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 hover:border-outline-variant transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-brand-linkedin">campaign</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">Meta Ad</span>
+</div>
+<span class="bg-surface-container px-2 py-1 rounded font-label-mono text-label-mono text-text-tertiary flex items-center gap-1 border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-brand-tiktok inline-block"></span>
+                                Imagen 4
+                            </span>
+</div>
+<div class="flex gap-4 flex-1">
+<div class="w-24 h-24 rounded-lg bg-surface border border-border-subtle overflow-hidden flex-shrink-0">
+<img alt="Ad Creative" class="w-full h-full object-cover" data-alt="A striking digital advertisement creative in a square format. The image features a bold, sans-serif headline '85% FASTER' in bright cyan against a dark charcoal textured background. Below the text, a subtle, elegant line graph curves upwards, glowing with a soft violet light. The design is minimalist, data-driven, and highly engaging for a tech audience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuUb_jvANaVOPbD8kdRossuokihTfHKQaOojTzCBIjHhPSftY0F3Ir1JmEr7VMrV4QbNUPkRjEseuS4Z2RBCemfkY8vgiSmwoY-X3vdtQSg2B6iUVEMZrb2B_Zq1kWhInW1pHbFVMRUMg7iGDWJbrikboWxm-vMyjFXkkP4FpF9-YxjfQcXRcwM1HU6OhgfnOL9U417egy6D_2sk3ex6sHebJOx2CcdpcjCcslNRwwc3krAsX2Fo_YG0GBg9ynMy7jAAjSK79Chznu"/>
+</div>
+<div class="flex flex-col gap-2 justify-center">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-semibold">Cut onboarding time by 85%. Start your trial.</h3>
+<p class="font-body-sm text-body-sm text-text-secondary">Discover the UX patterns that leading SaaS companies use to activate users faster.</p>
+</div>
+</div>
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity mt-2">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">download</span>
+</button>
+</div>
+</article>
+<!-- Card 6: Google Ads RSA -->
+<article class="bg-surface-card rounded-xl border border-border-subtle p-container-padding flex flex-col gap-4 hover:border-outline-variant transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-primary">search</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">Google Ads RSA</span>
+</div>
+<span class="bg-surface-container px-2 py-1 rounded font-label-mono text-label-mono text-text-tertiary flex items-center gap-1 border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                                Claude Sonnet 4.6
+                            </span>
+</div>
+<div class="flex flex-col gap-3 flex-1">
+<div class="bg-surface rounded p-3 border border-border-subtle flex flex-col gap-1">
+<span class="text-[10px] text-text-tertiary uppercase font-label-mono">Headline 1</span>
+<span class="font-body-sm text-body-sm text-secondary">Efficient SaaS Onboarding</span>
+</div>
+<div class="bg-surface rounded p-3 border border-border-subtle flex flex-col gap-1">
+<span class="text-[10px] text-text-tertiary uppercase font-label-mono">Headline 2</span>
+<span class="font-body-sm text-body-sm text-secondary">From 14 Days to 2</span>
+</div>
+<div class="bg-surface rounded p-3 border border-border-subtle flex flex-col gap-1">
+<span class="text-[10px] text-text-tertiary uppercase font-label-mono">Description 1</span>
+<span class="font-body-sm text-body-sm text-text-primary">Learn the exact UX patterns we used to streamline setup and boost activation.</span>
+</div>
+</div>
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity mt-2">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-surface hover:bg-surface-container text-text-secondary hover:text-text-primary transition-colors border border-border-subtle">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+</button>
+</div>
+</article>
+</section>
+</div>
+<!-- Right Column: Context Panel -->
+<aside class="w-80 border-l border-border-subtle bg-surface-card p-container-padding flex flex-col gap-8 overflow-y-auto hidden lg:flex flex-shrink-0">
+<!-- Brand Voice Card -->
+<section class="flex flex-col gap-3">
+<h3 class="font-label-mono text-label-mono text-text-secondary uppercase tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">record_voice_over</span>
+                        Brand Voice
+                    </h3>
+<div class="bg-surface rounded-xl border border-border-subtle p-4 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<p class="font-body-md text-body-md text-text-primary italic relative z-10">
+                            "Confident, technical, slight dry humor — never corporate"
+                        </p>
+</div>
+</section>
+<!-- Model Routing -->
+<section class="flex flex-col gap-3">
+<h3 class="font-label-mono text-label-mono text-text-secondary uppercase tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">router</span>
+                        Model Routing
+                    </h3>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between bg-surface p-3 rounded-lg border border-border-subtle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-tertiary text-sm">notes</span>
+<span class="font-body-sm text-body-sm text-text-primary">Text</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-mono text-label-mono text-text-secondary">Claude</span>
+<span class="font-label-mono text-label-mono text-text-tertiary bg-surface-container px-1.5 py-0.5 rounded">$0.004</span>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface p-3 rounded-lg border border-border-subtle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-tertiary text-sm">image</span>
+<span class="font-body-sm text-body-sm text-text-primary">Image</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-mono text-label-mono text-text-secondary">Imagen</span>
+<span class="font-label-mono text-label-mono text-text-tertiary bg-surface-container px-1.5 py-0.5 rounded">$0.02</span>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface p-3 rounded-lg border border-border-subtle">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-tertiary text-sm">movie</span>
+<span class="font-body-sm text-body-sm text-text-primary">Video</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-mono text-label-mono text-text-secondary">Veo</span>
+<span class="font-label-mono text-label-mono text-text-tertiary bg-surface-container px-1.5 py-0.5 rounded">$0.15</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Schedule -->
+<section class="flex flex-col gap-3">
+<h3 class="font-label-mono text-label-mono text-text-secondary uppercase tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                        Quick Schedule
+                    </h3>
+<div class="bg-surface rounded-xl border border-border-subtle p-4 flex justify-between items-center">
+<div class="flex flex-col items-center gap-2 opacity-50">
+<span class="font-label-mono text-[10px] text-text-tertiary uppercase">Mon</span>
+<div class="w-2 h-2 rounded-full bg-surface-container-high border border-border-subtle"></div>
+</div>
+<div class="flex flex-col items-center gap-2 opacity-50">
+<span class="font-label-mono text-[10px] text-text-tertiary uppercase">Tue</span>
+<div class="w-2 h-2 rounded-full bg-surface-container-high border border-border-subtle"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="font-label-mono text-[10px] text-brand-tiktok uppercase font-bold">Wed</span>
+<div class="w-2 h-2 rounded-full bg-brand-tiktok shadow-[0_0_8px_rgba(0,242,234,0.6)]"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="font-label-mono text-[10px] text-primary uppercase font-bold">Thu</span>
+<div class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(208,188,255,0.6)]"></div>
+</div>
+<div class="flex flex-col items-center gap-2 opacity-50">
+<span class="font-label-mono text-[10px] text-text-tertiary uppercase">Fri</span>
+<div class="w-2 h-2 rounded-full bg-surface-container-high border border-border-subtle"></div>
+</div>
+<div class="flex flex-col items-center gap-2 opacity-50">
+<span class="font-label-mono text-[10px] text-text-tertiary uppercase">Sat</span>
+<div class="w-2 h-2 rounded-full bg-surface-container-high border border-border-subtle"></div>
+</div>
+<div class="flex flex-col items-center gap-2 opacity-50">
+<span class="font-label-mono text-[10px] text-text-tertiary uppercase">Sun</span>
+<div class="w-2 h-2 rounded-full bg-surface-container-high border border-border-subtle"></div>
+</div>
+</div>
+</section>
+</aside>
+</main>
+<!-- JSON Component: BottomNavBar -->
+<nav class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex items-center gap-4 bg-surface-card/80 dark:bg-surface-card/80 backdrop-blur-xl rounded-full px-6 py-3 border border-border-subtle shadow-[0_20px_40px_rgba(0,0,0,0.4)] md:hidden">
+<!-- Active Item -->
+<a class="flex items-center gap-2 bg-primary text-on-primary rounded-full px-4 py-2 hover:scale-105 active:scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined text-sm">auto_fix_high</span>
+<span class="font-label-mono text-label-mono font-bold">Generate all</span>
+</a>
+<!-- Inactive Item -->
+<div class="flex items-center gap-2 text-text-primary px-4 py-2 hover:scale-105 transition-transform duration-200 cursor-pointer">
+<span class="material-symbols-outlined text-sm">graphic_eq</span>
+<span class="font-label-mono text-label-mono">Voice match: 94%</span>
+</div>
+</nav>
+<!-- Desktop Floating Action Button (Alternative representation of bottom bar for desktop) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 items-center gap-2 bg-surface-card/80 backdrop-blur-xl rounded-full p-2 border border-border-subtle shadow-[0_20px_40px_rgba(0,0,0,0.4)] hidden md:flex">
+<div class="flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-border-subtle">
+<span class="material-symbols-outlined text-sm text-brand-tiktok">graphic_eq</span>
+<span class="font-label-mono text-label-mono text-text-primary">Voice match: 94%</span>
+</div>
+<button class="flex items-center gap-2 bg-gradient-to-r from-primary to-brand-tiktok text-surface-card rounded-full px-6 py-2 hover:opacity-90 active:scale-95 transition-all duration-200 font-bold">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_fix_high</span>
+<span class="font-label-mono text-label-mono">Generate all</span>
+</button>
+</div>
+</div>
+</body></html>

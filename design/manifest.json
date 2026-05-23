@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "01-design-system",
+    "status": "no-content"
+  },
+  {
+    "slug": "02-brandwave-logo",
+    "title": "Brandwave Logo",
+    "status": "ok",
+    "screenshot": "screens\\02-brandwave-logo.txt",
+    "code": "code\\02-brandwave-logo.svg"
+  },
+  {
+    "slug": "03-content-studio",
+    "title": "Content Studio Dashboard",
+    "status": "ok",
+    "screenshot": "screens\\03-content-studio.txt",
+    "code": "code\\03-content-studio.html"
+  },
+  {
+    "slug": "04-content-calendar",
+    "title": "Content Calendar",
+    "status": "ok",
+    "screenshot": "screens\\04-content-calendar.txt",
+    "code": "code\\04-content-calendar.html"
+  },
+  {
+    "slug": "05-platform-connections",
+    "title": "Platform Connections",
+    "status": "ok",
+    "screenshot": "screens\\05-platform-connections.txt",
+    "code": "code\\05-platform-connections.html"
+  },
+  {
+    "slug": "06-podcast-builder",
+    "title": "Podcast Builder",
+    "status": "ok",
+    "screenshot": "screens\\06-podcast-builder.txt",
+    "code": "code\\06-podcast-builder.html"
+  },
+  {
+    "slug": "07-brand-voice-trainer",
+    "title": "Brand Voice Trainer",
+    "status": "ok",
+    "screenshot": "screens\\07-brand-voice-trainer.txt",
+    "code": "code\\07-brand-voice-trainer.html"
+  }
+]

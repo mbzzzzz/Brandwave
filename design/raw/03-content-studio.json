@@ -1,0 +1,28 @@
+{
+  "id": 102,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"name\":\"projects/18245457433308458656/screens/5f7cbbf240924406af7b12f1ab8a62c9\",\"title\":\"Content Studio Dashboard\",\"screenshot\":{\"name\":\"projects/18245457433308458656/files/7d2dff29c7ae44e786f76f891b9d8b03\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ADBb0ug8n7z2S4yTZC0DLFNQc6th3yHWS0HUOY15XxMGAW0IgXG2MyBWSf8k6-RFljTTYcru0nN9H0rDmbaoWWHxb5X7_95hB7O7TH-1tesClLMcyrdVWds3kH8WIgInzpVkkzq78xppvf1B6yMhXROFdrI-CROqpW8RHkxzZ5eJlF5zpDSGQas-qzWa3RGLqVE07c8ytDJ4j4r1UiHfjayTu_N0wuICs8z4BedNtHkB5SQFl_IltG9-EoDNqMM\"},\"htmlCode\":{\"name\":\"projects/18245457433308458656/files/922814b0dcf149dda1f9a0e00fd3de59\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2Y0ZWViYzFiYmM2ZTRhMzFiZTFjODlmMDdjYjAxN2MzEgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"2560\",\"height\":\"2048\",\"deviceType\":\"DESKTOP\"}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "deviceType": "DESKTOP",
+      "height": "2048",
+      "htmlCode": {
+        "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2Y0ZWViYzFiYmM2ZTRhMzFiZTFjODlmMDdjYjAxN2MzEgsSBxCd0L_FiAQYAZIBJAoKcHJvamVjdF9pZBIWQhQxODI0NTQ1NzQzMzMwODQ1ODY1Ng&filename=&opi=89354086",
+        "mimeType": "text/html",
+        "name": "projects/18245457433308458656/files/922814b0dcf149dda1f9a0e00fd3de59"
+      },
+      "name": "projects/18245457433308458656/screens/5f7cbbf240924406af7b12f1ab8a62c9",
+      "screenshot": {
+        "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ug8n7z2S4yTZC0DLFNQc6th3yHWS0HUOY15XxMGAW0IgXG2MyBWSf8k6-RFljTTYcru0nN9H0rDmbaoWWHxb5X7_95hB7O7TH-1tesClLMcyrdVWds3kH8WIgInzpVkkzq78xppvf1B6yMhXROFdrI-CROqpW8RHkxzZ5eJlF5zpDSGQas-qzWa3RGLqVE07c8ytDJ4j4r1UiHfjayTu_N0wuICs8z4BedNtHkB5SQFl_IltG9-EoDNqMM",
+        "name": "projects/18245457433308458656/files/7d2dff29c7ae44e786f76f891b9d8b03"
+      },
+      "title": "Content Studio Dashboard",
+      "width": "2560"
+    }
+  }
+}
